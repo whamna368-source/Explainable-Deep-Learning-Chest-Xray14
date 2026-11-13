@@ -76,30 +76,25 @@ These visualizations are exploratory. They have not been validated against exper
 ## Repository Structure
 The repository is organized as follows:
 
+```
 Explainable-Deep-Learning-ChestXray14/
-│
 ├── README.md
-│
 ├── configs/
 │   ├── unweighted_experiment_config.json
 │   └── weighted_experiment_verified_metadata.json
-│
 ├── docs/
 │   ├── METHODS.md
 │   ├── RESULTS.md
 │   ├── DISCUSSION.md
 │   └── CONCLUSION.md
-│
 ├── figures/
 │   ├── class_imbalance.png
 │   ├── class_imbalance_updated.png
 │   ├── weighted_vs_unweighted_AP.png
 │   ├── weighted_vs_unweighted_ROC_AUC.png
 │   └── publication_figure_index.csv
-│
 ├── notebooks/
 │   └── ChestXray14_Research_CLEAN_REVIEW.ipynb
-│
 └── results/
     ├── class_imbalance_counts.csv
     ├── epoch5_validation_auc.csv
@@ -110,6 +105,9 @@ Explainable-Deep-Learning-ChestXray14/
     ├── unweighted_per_disease_test_results.csv
     ├── validation_optimal_thresholds.csv
     └── weighted_vs_unweighted_final_comparison.csv
+```
+
+ 
 
 The repository contains the cleaned review notebook, experiment configuration records, research documentation, selected figures, and aggregate experimental results.
 
