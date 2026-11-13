@@ -1,0 +1,15 @@
+Disease,ROC_AUC,Average_Precision,Positive_Test_Images
+Atelectasis,0.7913,0.3097,1673
+Cardiomegaly,0.917,0.3182,439
+Effusion,0.8741,0.4909,1889
+Infiltration,0.6927,0.3327,2931
+Mass,0.8076,0.2681,722
+Nodule,0.7417,0.1981,945
+Pneumonia,0.7193,0.0348,209
+Pneumothorax,0.8722,0.2798,725
+Consolidation,0.793,0.1426,730
+Edema,0.8915,0.1596,374
+Emphysema,0.9199,0.3789,454
+Fibrosis,0.7946,0.0781,271
+Pleural_Thickening,0.7926,0.1359,484
+Hernia,0.8851,0.1421,27

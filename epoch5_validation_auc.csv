@@ -1,0 +1,15 @@
+Disease,ROC-AUC
+Hernia,0.9367
+Cardiomegaly,0.9146
+Emphysema,0.9066
+Edema,0.8787
+Effusion,0.8723
+Pneumothorax,0.867
+Mass,0.8281
+Consolidation,0.8131
+Fibrosis,0.7944
+Pleural_Thickening,0.7939
+Atelectasis,0.7932
+Nodule,0.7387
+Pneumonia,0.726
+Infiltration,0.7053
