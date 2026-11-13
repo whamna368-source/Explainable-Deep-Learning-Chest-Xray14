@@ -1,0 +1,24 @@
+{
+    "model": "DenseNet121",
+    "num_classes": 14,
+    "image_size": [
+        224,
+        224
+    ],
+    "checkpoint_epoch": 5,
+    "checkpoint_training_loss": 0.8342031888577293,
+    "optimizer_learning_rate_in_checkpoint": 0.0001,
+    "optimizer_betas_in_checkpoint": [
+        0.9,
+        0.999
+    ],
+    "optimizer_epsilon_in_checkpoint": 1e-08,
+    "optimizer_weight_decay_in_checkpoint": 0,
+    "optimizer_class": null,
+    "loss_function": null,
+    "class_weighting_method": null,
+    "batch_size": null,
+    "training_transforms": null,
+    "random_seed": null,
+    "notes": "Null values indicate settings that could not be independently recovered. Optimizer state is consistent with Adam, but its class name was not explicitly stored."
+}

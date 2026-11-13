@@ -1,0 +1,15 @@
+{
+    "model": "DenseNet121",
+    "num_classes": 14,
+    "loss_function": "BCEWithLogitsLoss",
+    "optimizer": "Adam",
+    "learning_rate": 0.0001,
+    "batch_size": 16,
+    "epochs": 5,
+    "weight_decay": 0,
+    "weighted_loss": false,
+    "image_size": [
+        224,
+        224
+    ]
+}
