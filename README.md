@@ -74,16 +74,46 @@ Grad-CAM was explored to visualize activation patterns associated with model pre
 These visualizations are exploratory. They have not been validated against expert annotations or lesion-localization ground truth and should not be interpreted as evidence of diagnostic reasoning or accurate lesion localization.
 
 ## Repository Structure
+The repository is organized as follows:
 
-- `configs/`: experiment configuration records
-- `docs/`: research methodology, results, discussion, and conclusion
-- `figures/`: selected research figures
-- `results/`: aggregate experiment results
-- `notebooks/`: placeholder for notebooks
-- `src/`: placeholder for source code
-- `supplementary/`: supplementary materials
+Explainable-Deep-Learning-ChestXray14/
+│
+├── README.md
+│
+├── configs/
+│   ├── unweighted_experiment_config.json
+│   └── weighted_experiment_verified_metadata.json
+│
+├── docs/
+│   ├── METHODS.md
+│   ├── RESULTS.md
+│   ├── DISCUSSION.md
+│   └── CONCLUSION.md
+│
+├── figures/
+│   ├── class_imbalance.png
+│   ├── class_imbalance_updated.png
+│   ├── weighted_vs_unweighted_AP.png
+│   ├── weighted_vs_unweighted_ROC_AUC.png
+│   └── publication_figure_index.csv
+│
+├── notebooks/
+│   └── ChestXray14_Research_CLEAN_REVIEW.ipynb
+│
+└── results/
+    ├── class_imbalance_counts.csv
+    ├── epoch5_validation_auc.csv
+    ├── final_test_metrics.csv
+    ├── final_test_threshold_metrics.csv
+    ├── retraining_history.csv
+    ├── training_history.csv
+    ├── unweighted_per_disease_test_results.csv
+    ├── validation_optimal_thresholds.csv
+    └── weighted_vs_unweighted_final_comparison.csv
 
-The clean review notebook is currently maintained separately and has not yet been incorporated into this repository draft.
+The repository contains the cleaned review notebook, experiment configuration records, research documentation, selected figures, and aggregate experimental results.
+
+The notebook has undergone structural validation, but its complete end-to-end reproducibility has not yet been established.
 
 ## Important Limitations
 
